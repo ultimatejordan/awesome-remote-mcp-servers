@@ -3675,6 +3675,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Claim Done](https://claimdone.com.au/connect-your-ai-assistant/) `https://claimdone.com.au/mcp`
   [![Claim Done MCP connector](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.claimdone/claimdone)
   🔓 - Drafts Australian letters of demand, tribunal applications and notices, and returns a payment link. Not a law firm.
+- [Class Action Hero](https://classactionhero.app/) `https://mcp.classactionhero.app/mcp`
+  [![Class Action Hero MCP connector](https://glama.ai/mcp/connectors/app.classactionhero/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.classactionhero/mcp)
+  🔓 - Open U.S. class action settlements: search, deadlines, eligibility and proof, claim kits, breach checks, payout status.
 - [ClevSec EU compliance](https://clevsec.one/mcp/) `https://mcp.clevsec.one/mcp`
   [![ClevSec EU compliance MCP connector](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/one.clevsec/eu-compliance)
   🔓 - Rule-based NIS2, DORA, GDPR and Cyber Resilience Act checks, with the legal sources for every answer.
